@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Usagi Desktop Pet</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main id="stage">
+      <section id="bubble" hidden>
+        <div id="bubble-source"></div>
+        <div id="bubble-text"></div>
+        <button id="bubble-dismiss" type="button" aria-label="Dismiss message">x</button>
+      </section>
+      <section id="pet" aria-label="Usagi Codex desktop pet"></section>
+      <section id="task-panel">
+        <header id="task-panel-header">
+          <span>Tasks</span>
+          <div id="size-controls" aria-label="Pet size controls">
+            <button id="size-down" type="button">-</button>
+            <button id="size-up" type="button">+</button>
+          </div>
+        </header>
+        <div id="task-list"></div>
+      </section>
+    </main>
+    <script src="./renderer.js"></script>
+  </body>
+</html>

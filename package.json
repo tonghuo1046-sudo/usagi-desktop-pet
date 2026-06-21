@@ -1,0 +1,22 @@
+{
+  "name": "usagi-desktop-pet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone desktop pet that can react to Codex, Codex CLI, and Claude Code events.",
+  "main": "src/main/main.js",
+  "bin": {
+    "usagi-codex": "./bin/usagi-codex.js",
+    "usagi-claude": "./bin/usagi-claude.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check src/main/main.js && node --check src/preload/preload.js && node --check src/renderer/renderer.js && node --check src/shared/events.js && node --check src/adapters/mockAdapter.js && node --check src/adapters/processWrapperAdapter.js && node --check src/adapters/codexDesktopAdapter.js && node --check src/adapters/codexCliAdapter.js && node --check src/adapters/claudeCodeAdapter.js && node --check src/main/eventServer.js && node --check src/wrappers/eventClient.js && node --check src/wrappers/runWrappedTool.js && node --check bin/usagi-codex.js && node --check bin/usagi-claude.js",
+    "dev:renderer": "node scripts/serve-renderer.js",
+    "package:portable": "node scripts/package-portable-win.js",
+    "install:claude-hooks": "node scripts/install-claude-hooks.js"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7"
+  }
+}
